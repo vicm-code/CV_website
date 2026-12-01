@@ -339,7 +339,7 @@ img {
 }
 
 .lightbox::backdrop {
-    background: rgba(0, 0, 0, 0.92);
+    background: rgba(0, 0, 0, 0.84);
 }
 
 .lightbox-image {
