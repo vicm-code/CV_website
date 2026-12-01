@@ -85,6 +85,11 @@ img {
     margin-bottom: 0;
 }
 
+.logo-picture {
+    display: block;
+    width: 100%;
+}
+
 .sidebar a.logo-link {
     display: block;
     width: 100%;
@@ -520,6 +525,13 @@ img {
     }
 
     .sidebar a.logo-link {
+        display: flex;
+        align-items: center;
+        width: auto;
+        height: 100%;
+    }
+
+    .logo-picture {
         display: flex;
         align-items: center;
         width: auto;
